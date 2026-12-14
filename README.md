@@ -347,7 +347,7 @@ PaperPlane is a learning project and is not intended to replace a production ema
 
 ## License
 
-This Project is subjected under MIT License.. check [LICENSE](LICENSE.md)
+This Project is subjected under MIT License.. check [LICENSE](LICENSE)
 
 ---
 
