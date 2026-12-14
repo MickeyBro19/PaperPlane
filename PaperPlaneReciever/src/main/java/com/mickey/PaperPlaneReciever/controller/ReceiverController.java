@@ -50,8 +50,6 @@ public class ReceiverController {
         } catch (RestClientException exception) {
             model.addFlashAttribute("error", "Could not connect to the mail service.");
         }
-        model.addFlashAttribute("emailList", receiverService.getInboxEmails());
-        model.addFlashAttribute("activeFolder", "inbox");
         return "redirect:/inbox";
     }
 
